@@ -1,0 +1,49 @@
+# Web框架
+fastapi
+uvicorn[standard]
+python-multipart
+sse-starlette
+
+# 数据校验
+pydantic
+pydantic-settings
+
+# 数据库
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# 向量数据库
+pymilvus
+
+# 缓存 / 消息队列
+redis
+celery[redis]
+
+# 文件存储
+minio
+
+# LLM & AI
+langchain
+langchain-openai
+langchain-community
+sentence-transformers
+FlagEmbedding
+openai
+tiktoken
+
+# 文档处理
+PyMuPDF
+python-docx
+markdown
+pdfplumber
+
+# 认证
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+
+# 工具
+httpx
+python-dotenv
+loguru
